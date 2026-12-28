@@ -1,0 +1,6 @@
+{
+  "name": "A Birthday Surprise",
+  "description": "An interactive, cinematic birthday surprise with a password lock, magical blooming tree animation, keepsake photo reveal, music, and personal letter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
