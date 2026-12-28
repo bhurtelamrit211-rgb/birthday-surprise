@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Heart, ArrowRight } from 'lucide-react';
 import { BotanicalDivider, CornerFloral } from './FloralDecor';
 
-const PHOTO_SRC = '/assets/aistudio/8e894416-8222-498e-b109-20c241c273f7_83fa1622.jpg';
+const PHOTO_SRC = '/assets/aistudio/8e894416-8222-498e-b109-20c241c273f7-83fa1622.jpg';
 
 interface BirthdayRevealProps {
   onNext: () => void;
