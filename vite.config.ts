@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/birthday-surprise/',
     plugins: [
       react(),
       tailwindcss(),
